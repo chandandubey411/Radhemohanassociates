@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Verma",
+    "rating": 5,
+    "comment": "Professional service and smooth experience. Found my dream home thanks to their guidance.",
+    "image": "/images/testimonials/user1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Shreya Gupta",
+    "rating": 4,
+    "comment": "Great communication and transparent process throughout the deal.",
+    "image": "/images/testimonials/user2.jpg"
+  }
+]
+

@@ -1,0 +1,100 @@
+[
+  {
+    "id": 1,
+    "title": "Luxury 3BHK Apartment",
+    "price": 15000000,
+    "address": "Ahinsa Khand 2, Indirapuram, Ghaziabad",
+    "location": "Indirapuram",
+    "type": "Apartment",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 1850,
+    "amenities": ["Parking", "Swimming Pool", "Gym", "Clubhouse"],
+    "description": "A spacious luxury apartment with modern interiors, modular kitchen, and panoramic balcony views.",
+    "images": [
+      "https://i.pinimg.com/736x/89/7e/7c/897e7c1cbffa7a1b7f55dab8dd4f8716.jpg",
+      "/images/properties/p1-2.jpg",
+      "/images/properties/p1-3.jpg"
+    ],
+    "agentId": 101,
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "2BHK Park-Facing Flat",
+    "price": 12000000,
+    "address": "Niti Khand 3, Opp D Mall, Indirapuram",
+    "location": "Indirapuram",
+    "type": "Apartment",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1250,
+    "amenities": ["Parking", "Lift"],
+    "description": "A bright and cozy 2BHK unit facing the central park with ample natural light and ventilation.",
+    "images": [
+      "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSit8Kzl4Wqs2VPhp25Lpu16HsAzJTw4s0iiY3D1YlTrZ5xtSsr9Ohf-_uQ4pkF",
+      "/images/properties/p2-2.jpg"
+    ],
+    "agentId": 102,
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "2BHK Park-Facing Flat",
+    "price": 12000000,
+    "address": "Niti Khand 3, Opp D Mall, Indirapuram",
+    "location": "Indirapuram",
+    "type": "Apartment",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1250,
+    "amenities": ["Parking", "Lift"],
+    "description": "A bright and cozy 2BHK unit facing the central park with ample natural light and ventilation.",
+    "images": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG-KhC1jq8DLrFM1Vya-zRk2NekOnLHDzsdtq9wLtVNkvb-595W0nkLLe8SpVT",
+      "/images/properties/p2-2.jpg"
+    ],
+    "agentId": 102,
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Premium 4BHK Penthouse",
+    "price": 25000000,
+    "address": "Shipra Suncity, Indirapuram",
+    "location": "Indirapuram",
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 2600,
+    "amenities": ["Terrace Garden", "Parking", "Home Theatre", "Jacuzzi"],
+    "description": "A premium penthouse with private terrace garden, luxurious interiors, and high-end fittings.",
+    "images": [
+      "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStVh2FTHZH-eaM3yxCXzxGCKYEJ9UHLpN_k8KkLNeCXZIeSchHxDvIpdemAWo-",
+      "https://i.pinimg.com/736x/89/7e/7c/897e7c1cbffa7a1b7f55dab8dd4f8716.jpg",
+      "/images/properties/p3-3.jpg"
+    ],
+    "agentId": 101,
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "Premium 4BHK Penthouse",
+    "price": 25000000,
+    "address": "Shipra Suncity, Indirapuram",
+    "location": "Indirapuram",
+    "type": "Penthouse",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 2600,
+    "amenities": ["Terrace Garden", "Parking", "Home Theatre", "Jacuzzi"],
+    "description": "A premium penthouse with private terrace garden, luxurious interiors, and high-end fittings.",
+    "images": [
+      "https://5.imimg.com/data5/GLADMIN/Default/2022/7/KM/RT/KQ/90525/pop-ceilings-design-250x250.jpg",
+      "https://i.pinimg.com/736x/89/7e/7c/897e7c1cbffa7a1b7f55dab8dd4f8716.jpg",
+      "/images/properties/p3-3.jpg"
+    ],
+    "agentId": 101,
+    "featured": false
+  }
+]

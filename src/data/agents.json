@@ -1,0 +1,42 @@
+[
+  {
+    "id": 101,
+    "name": "Deepak Sinha",
+    "role": "Senior Property Consultant",
+    "phone": "9818900012",
+    "email": " associatesradhemohan@gmail.com",
+    "profileImage": "https://tse2.mm.bing.net/th/id/OIP.FPu9JuEm97kbMMIJScxVIgHaE8?pid=Api&P=0&h=220",
+    "bio": "With 10+ years of experience in real estate deals specializing in Indirapuram and Noida.",
+    "listings": [1, 3]
+  },
+  {
+    "id": 102,
+    "name": "Roneet Sharma",
+    "role": "Real Estate Advisor",
+    "phone": "9818900012",
+    "email": " associatesradhemohan@gmail.com",
+    "profileImage": "https://images.stockcake.com/public/a/3/9/a398c3fc-790b-4c2c-8715-c8d5c627b08a_large/smiling-professional-man-stockcake.jpg",
+    "bio": "Focused on helping families find the perfect homes with complete transparency.",
+    "listings": [2]
+  },
+  {
+    "id": 103,
+    "name": "Aarav Mehta",
+    "role": "Property Specialist",
+    "phone": "9818900012",
+    "email": " associatesradhemohan@gmail.com",
+    "profileImage": "https://www.conovercompany.com/wp-content/uploads/2017/08/iStock-544804238-1600x1068.jpg",
+    "bio": "Expert in residential property investments and client consultation.",
+    "listings": [1]
+  },
+  {
+    "id": 104,
+    "name": "Pooja Verma",
+    "role": "Luxury Estate Advisor",
+    "phone": "9818900012",
+    "email": " associatesradhemohan@gmail.com",
+    "profileImage": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHJvZmVzc2lvbmFsfGVufDB8fDB8fHww",
+    "bio": "Specializing in high-end and luxury residential properties with a premium client experience.",
+    "listings": [3]
+  }
+]
